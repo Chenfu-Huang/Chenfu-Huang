@@ -1,19 +1,4 @@
-<div align="center">
-
-# Chenfu Huang
-
-### Product Designer · AI Builder · Hardware Innovator
-
-📍 Hong Kong SAR
-
-![Design](https://img.shields.io/badge/Industrial_Design-171717?style=for-the-badge)
-![AI](https://img.shields.io/badge/Artificial_Intelligence-2563EB?style=for-the-badge)
-![Hardware](https://img.shields.io/badge/Hardware-171717?style=for-the-badge)
-![Robotics](https://img.shields.io/badge/Robotics-2563EB?style=for-the-badge)
-
-</div>
-
----
+<img width="2172" height="724" alt="陈福黄工业设计作品集" src="https://github.com/user-attachments/assets/a89e9f83-34b5-492f-8dd5-12b668bf97b4" />
 
 ## 👋 About Me
 
