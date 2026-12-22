@@ -1,4 +1,4 @@
-<img width="2172" height="724" alt="陈福黄工业设计作品集" src="https://github.com/user-attachments/assets/a89e9f83-34b5-492f-8dd5-12b668bf97b4" />
+<img width="2172" height="724" alt="晨富黄工业设计作品集" src="https://github.com/user-attachments/assets/a89e9f83-34b5-492f-8dd5-12b668bf97b4" />
 
 ## 👋 About Me
 
@@ -9,7 +9,26 @@ My background spans transportation design, yacht design, intelligent hardware an
 I'm passionate about transforming emerging technologies into meaningful products and building technology-driven businesses for global markets.
 
 ---
+## ⚡ Featured Interactive Project
 
+### Shared Bike Navigation
+
+**Product Design · Human–Machine Interaction · Smart Mobility**
+
+[![Shared Bike Navigation](https://raw.githubusercontent.com/Chenfu-Huang/dlp-bike-navigation/main/preview.png)](https://chenfu-huang.github.io/dlp-bike-navigation/)
+
+A projection-based navigation concept for shared bicycles,
+designed to help cyclists keep their eyes on the road.
+
+- DLP road projection navigation
+- Adaptive downhill minimal mode
+- Simulated handlebar haptic feedback
+- Interactive riding scenario simulation
+
+[![Live Demo](https://img.shields.io/badge/▶_LIVE_DEMO-00C9A7?style=for-the-badge)](https://chenfu-huang.github.io/dlp-bike-navigation/)
+[![GitHub](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/Chenfu-Huang/dlp-bike-navigation)
+
+---
 ## 💼 Experience
 
 ### Hong Kong Center for Construction Robotics (HKCRC)
