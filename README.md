@@ -9,24 +9,38 @@ My background spans transportation design, yacht design, intelligent hardware an
 I'm passionate about transforming emerging technologies into meaningful products and building technology-driven businesses for global markets.
 
 ---
-## ⚡ Featured Interactive Project
+## ⚡ Featured Interactive Projects
 
-### Shared Bike Navigation
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Product Design · Human–Machine Interaction · Smart Mobility**
+### DLP Shared Bike Navigation
 
-[![Shared Bike Navigation](https://raw.githubusercontent.com/Chenfu-Huang/dlp-bike-navigation/main/preview.png)](https://chenfu-huang.github.io/dlp-bike-navigation/)
+[![Shared bike projecting directions onto the road](https://chenfu-huang.github.io/dlp-bike-navigation/preview.png)](https://chenfu-huang.github.io/dlp-bike-navigation/)
 
-A projection-based navigation concept for shared bicycles,
-designed to help cyclists keep their eyes on the road.
+**Interaction Design · Smart Mobility**
 
-- DLP road projection navigation
-- Adaptive downhill minimal mode
-- Simulated handlebar haptic feedback
-- Interactive riding scenario simulation
+A projector in the bike’s QR module puts turn cues on the road. Try riding downhill to see the display simplify as speed increases.
 
-[![Live Demo](https://img.shields.io/badge/▶_LIVE_DEMO-00C9A7?style=for-the-badge)](https://chenfu-huang.github.io/dlp-bike-navigation/)
-[![GitHub](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/Chenfu-Huang/dlp-bike-navigation)
+[**Case study**](https://chenfu-huang.github.io/dlp-bike-navigation/) · [**Try the ride**](https://chenfu-huang.github.io/dlp-bike-navigation/#demo) · [GitHub](https://github.com/Chenfu-Huang/dlp-bike-navigation)
+
+</td>
+<td width="50%" valign="top">
+
+### Urban Drone Patch Plan
+
+[![Urban Mend drone on a brick wall](https://chenfu-huang.github.io/Urban-Drone-Patch-Plan/preview.png)](https://chenfu-huang.github.io/Urban-Drone-Patch-Plan/)
+
+**Service Design · Robotics**
+
+Draw a flower over a scanned crack in a brick wall. Watch a simulated drone print your drawing in layers of colourful, ultra-light clay.
+
+[**Case study**](https://chenfu-huang.github.io/Urban-Drone-Patch-Plan/) · [**Try Bloom Studio**](https://chenfu-huang.github.io/Urban-Drone-Patch-Plan/#studio) · [GitHub](https://github.com/Chenfu-Huang/Urban-Drone-Patch-Plan)
+
+</td>
+</tr>
+</table>
 
 ---
 ## 💼 Experience
